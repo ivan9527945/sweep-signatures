@@ -1,7 +1,7 @@
 {
   "format": "sweep-signatures",
   "formatVersion": 2,
-  "catalogVersion": 112,
+  "catalogVersion": 113,
   "signatures": [
     {
       "id": "sweep-airtag",
@@ -4058,6 +4058,10 @@
         },
         {
           "kind": "oui",
+          "value": "2C:1D:BB"
+        },
+        {
+          "kind": "oui",
           "value": "2C:B4:71"
         },
         {
@@ -4119,6 +4123,10 @@
         {
           "kind": "oui",
           "value": "A8:80:55"
+        },
+        {
+          "kind": "oui",
+          "value": "A8:AB:18"
         },
         {
           "kind": "oui",
@@ -8164,6 +8172,10 @@
         },
         {
           "kind": "oui",
+          "value": "74:3E:EA"
+        },
+        {
+          "kind": "oui",
           "value": "74:4A:A4"
         },
         {
@@ -8672,6 +8684,10 @@
         },
         {
           "kind": "oui",
+          "value": "B8:E3:BF"
+        },
+        {
+          "kind": "oui",
           "value": "B8:F0:B9"
         },
         {
@@ -8929,6 +8945,10 @@
         {
           "kind": "oui",
           "value": "D8:55:A3"
+        },
+        {
+          "kind": "oui",
+          "value": "D8:60:E6"
         },
         {
           "kind": "oui",
@@ -9474,6 +9494,10 @@
         },
         {
           "kind": "oui",
+          "value": "04:95:8E"
+        },
+        {
+          "kind": "oui",
           "value": "04:9F:CA"
         },
         {
@@ -9759,6 +9783,10 @@
         {
           "kind": "oui",
           "value": "10:A4:DA"
+        },
+        {
+          "kind": "oui",
+          "value": "10:AC:64"
         },
         {
           "kind": "oui",
@@ -10778,6 +10806,10 @@
         },
         {
           "kind": "oui",
+          "value": "3C:EF:11"
+        },
+        {
+          "kind": "oui",
           "value": "3C:F8:08"
         },
         {
@@ -11066,6 +11098,10 @@
         },
         {
           "kind": "oui",
+          "value": "4C:48:D4"
+        },
+        {
+          "kind": "oui",
           "value": "4C:54:99"
         },
         {
@@ -11083,6 +11119,10 @@
         {
           "kind": "oui",
           "value": "4C:AE:13"
+        },
+        {
+          "kind": "oui",
+          "value": "4C:AF:8E"
         },
         {
           "kind": "oui",
@@ -11323,6 +11363,10 @@
         {
           "kind": "oui",
           "value": "58:1F:28"
+        },
+        {
+          "kind": "oui",
+          "value": "58:1F:8E"
         },
         {
           "kind": "oui",
@@ -12062,6 +12106,10 @@
         },
         {
           "kind": "oui",
+          "value": "78:9F:5B"
+        },
+        {
+          "kind": "oui",
           "value": "78:B4:6A"
         },
         {
@@ -12210,6 +12258,10 @@
         },
         {
           "kind": "oui",
+          "value": "80:25:D2"
+        },
+        {
+          "kind": "oui",
           "value": "80:2E:C3"
         },
         {
@@ -12271,6 +12323,10 @@
         {
           "kind": "oui",
           "value": "80:FB:06"
+        },
+        {
+          "kind": "oui",
+          "value": "80:FF:60"
         },
         {
           "kind": "oui",
@@ -12471,6 +12527,10 @@
         {
           "kind": "oui",
           "value": "88:F8:72"
+        },
+        {
+          "kind": "oui",
+          "value": "8C:05:4D"
         },
         {
           "kind": "oui",
@@ -12802,6 +12862,10 @@
         },
         {
           "kind": "oui",
+          "value": "98:C0:63"
+        },
+        {
+          "kind": "oui",
           "value": "98:C0:8A"
         },
         {
@@ -12954,6 +13018,10 @@
         },
         {
           "kind": "oui",
+          "value": "A0:7C:E4"
+        },
+        {
+          "kind": "oui",
           "value": "A0:8C:F8"
         },
         {
@@ -13059,6 +13127,10 @@
         {
           "kind": "oui",
           "value": "A4:CA:A0"
+        },
+        {
+          "kind": "oui",
+          "value": "A4:CB:F6"
         },
         {
           "kind": "oui",
@@ -13191,6 +13263,10 @@
         {
           "kind": "oui",
           "value": "AC:8A:C7"
+        },
+        {
+          "kind": "oui",
+          "value": "AC:8B:32"
         },
         {
           "kind": "oui",
@@ -13531,6 +13607,10 @@
         {
           "kind": "oui",
           "value": "BC:76:C5"
+        },
+        {
+          "kind": "oui",
+          "value": "BC:90:1C"
         },
         {
           "kind": "oui",
@@ -14030,6 +14110,10 @@
         },
         {
           "kind": "oui",
+          "value": "D4:3F:38"
+        },
+        {
+          "kind": "oui",
           "value": "D4:40:F0"
         },
         {
@@ -14126,6 +14210,10 @@
         },
         {
           "kind": "oui",
+          "value": "D8:1E:A8"
+        },
+        {
+          "kind": "oui",
           "value": "D8:20:A2"
         },
         {
@@ -14187,6 +14275,10 @@
         {
           "kind": "oui",
           "value": "D8:DA:F1"
+        },
+        {
+          "kind": "oui",
+          "value": "D8:EB:A7"
         },
         {
           "kind": "oui",
@@ -14430,11 +14522,19 @@
         },
         {
           "kind": "oui",
+          "value": "E4:C1:D8"
+        },
+        {
+          "kind": "oui",
           "value": "E4:C2:D1"
         },
         {
           "kind": "oui",
           "value": "E4:D3:73"
+        },
+        {
+          "kind": "oui",
+          "value": "E4:DB:52"
         },
         {
           "kind": "oui",
@@ -16204,6 +16304,10 @@
         },
         {
           "kind": "oui",
+          "value": "1C:F3:A3"
+        },
+        {
+          "kind": "oui",
           "value": "1C:FA:68"
         },
         {
@@ -16289,6 +16393,10 @@
         {
           "kind": "oui",
           "value": "34:B1:26"
+        },
+        {
+          "kind": "oui",
+          "value": "34:BC:C3"
         },
         {
           "kind": "oui",
@@ -16437,6 +16545,10 @@
         {
           "kind": "oui",
           "value": "54:E6:FC"
+        },
+        {
+          "kind": "oui",
+          "value": "54:EB:06"
         },
         {
           "kind": "oui",
@@ -16825,6 +16937,10 @@
         {
           "kind": "oui",
           "value": "B0:BE:76"
+        },
+        {
+          "kind": "oui",
+          "value": "B0:D4:E6"
         },
         {
           "kind": "oui",
@@ -17653,6 +17769,10 @@
         {
           "kind": "oui",
           "value": "40:B0:76"
+        },
+        {
+          "kind": "oui",
+          "value": "44:40:AB"
         },
         {
           "kind": "oui",
