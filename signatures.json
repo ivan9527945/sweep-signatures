@@ -1,7 +1,7 @@
 {
   "format": "sweep-signatures",
   "formatVersion": 2,
-  "catalogVersion": 113,
+  "catalogVersion": 114,
   "signatures": [
     {
       "id": "sweep-airtag",
@@ -674,6 +674,10 @@
         {
           "kind": "oui",
           "value": "20:1F:55"
+        },
+        {
+          "kind": "oui",
+          "value": "AC:61:1E"
         },
         {
           "kind": "name",
@@ -2108,6 +2112,10 @@
         },
         {
           "kind": "oui",
+          "value": "08:53:B1"
+        },
+        {
+          "kind": "oui",
           "value": "0C:A6:4C"
         },
         {
@@ -2211,6 +2219,10 @@
         {
           "kind": "oui",
           "value": "3C:EF:8C"
+        },
+        {
+          "kind": "oui",
+          "value": "40:12:33"
         },
         {
           "kind": "oui",
@@ -6360,6 +6372,10 @@
         },
         {
           "kind": "oui",
+          "value": "8C:D6:89"
+        },
+        {
+          "kind": "oui",
           "value": "8C:FD:DE"
         },
         {
@@ -6681,6 +6697,10 @@
         {
           "kind": "oui",
           "value": "E8:F1:B0"
+        },
+        {
+          "kind": "oui",
+          "value": "EC:1B:F1"
         },
         {
           "kind": "oui",
@@ -16022,6 +16042,10 @@
         },
         {
           "kind": "oui",
+          "value": "90:2F:46"
+        },
+        {
+          "kind": "oui",
           "value": "90:9F:22"
         },
         {
@@ -16460,6 +16484,10 @@
         },
         {
           "kind": "oui",
+          "value": "40:C0:3A"
+        },
+        {
+          "kind": "oui",
           "value": "40:ED:00"
         },
         {
@@ -16641,6 +16669,10 @@
         {
           "kind": "oui",
           "value": "68:7F:F0"
+        },
+        {
+          "kind": "oui",
+          "value": "68:BA:E6"
         },
         {
           "kind": "oui",
@@ -17000,6 +17032,10 @@
         },
         {
           "kind": "oui",
+          "value": "C0:76:B3"
+        },
+        {
+          "kind": "oui",
           "value": "C0:C9:E3"
         },
         {
@@ -17193,6 +17229,10 @@
         {
           "kind": "oui",
           "value": "F4:2A:7D"
+        },
+        {
+          "kind": "oui",
+          "value": "F4:2A:DC"
         },
         {
           "kind": "oui",
@@ -18309,6 +18349,246 @@
         "https://miot-spec.org/miot-spec-v2/instances?status=all",
         "https://github.com/rytilahti/python-miio/blob/9a00e0888ef85f8d8d84888cabd9e46d1b0a18df/miio/discovery.py#L20-L26",
         "https://home.miot-spec.com/spec/loock.cateye.v01"
+      ]
+    },
+    {
+      "match": "hostname",
+      "pattern": "reolink*",
+      "vendor": "Reolink",
+      "model": "攝影機、錄影主機或門鈴",
+      "modelLocalized": {
+        "en": "camera, video recorder or doorbell",
+        "ja": "カメラ、レコーダーまたはドアホン"
+      },
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/home-assistant/core/blob/974e452dfbf6fea1a497b79173a9abb4c988dcf7/homeassistant/components/reolink/manifest.json"
+      ]
+    },
+    {
+      "match": "hostname",
+      "pattern": "axis-00408c*",
+      "vendor": "Axis",
+      "model": "攝影機、喇叭或對講機",
+      "modelLocalized": {
+        "en": "camera, speaker or intercom",
+        "ja": "カメラ、スピーカーまたはインターホン"
+      },
+      "confidence": "low",
+      "sources": [
+        "https://github.com/home-assistant/core/blob/974e452dfbf6fea1a497b79173a9abb4c988dcf7/homeassistant/components/axis/manifest.json"
+      ]
+    },
+    {
+      "match": "hostname",
+      "pattern": "axis-accc8e*",
+      "vendor": "Axis",
+      "model": "攝影機、喇叭或對講機",
+      "modelLocalized": {
+        "en": "camera, speaker or intercom",
+        "ja": "カメラ、スピーカーまたはインターホン"
+      },
+      "confidence": "low",
+      "sources": [
+        "https://github.com/home-assistant/core/blob/974e452dfbf6fea1a497b79173a9abb4c988dcf7/homeassistant/components/axis/manifest.json"
+      ]
+    },
+    {
+      "match": "hostname",
+      "pattern": "axis-b8a44f*",
+      "vendor": "Axis",
+      "model": "攝影機、喇叭或對講機",
+      "modelLocalized": {
+        "en": "camera, speaker or intercom",
+        "ja": "カメラ、スピーカーまたはインターホン"
+      },
+      "confidence": "low",
+      "sources": [
+        "https://github.com/home-assistant/core/blob/974e452dfbf6fea1a497b79173a9abb4c988dcf7/homeassistant/components/axis/manifest.json"
+      ]
+    },
+    {
+      "match": "hostname",
+      "pattern": "axis-e82725*",
+      "vendor": "Axis",
+      "model": "攝影機、喇叭或對講機",
+      "modelLocalized": {
+        "en": "camera, speaker or intercom",
+        "ja": "カメラ、スピーカーまたはインターホン"
+      },
+      "confidence": "low",
+      "sources": [
+        "https://github.com/home-assistant/core/blob/974e452dfbf6fea1a497b79173a9abb4c988dcf7/homeassistant/components/axis/manifest.json"
+      ]
+    },
+    {
+      "match": "hostname",
+      "pattern": "blink*",
+      "vendor": "Blink",
+      "model": "攝影機、門鈴或同步模組",
+      "modelLocalized": {
+        "en": "camera, doorbell or Sync Module",
+        "ja": "カメラ、ドアホンまたは Sync Module"
+      },
+      "confidence": "low",
+      "sources": [
+        "https://github.com/home-assistant/core/blob/974e452dfbf6fea1a497b79173a9abb4c988dcf7/homeassistant/components/blink/manifest.json"
+      ]
+    },
+    {
+      "match": "hostname",
+      "pattern": "openipc-*",
+      "vendor": "OpenIPC",
+      "model": "攝影機（OpenIPC 韌體）",
+      "modelLocalized": {
+        "en": "camera (OpenIPC firmware)",
+        "ja": "カメラ（OpenIPC ファームウェア）"
+      },
+      "confidence": "high",
+      "sources": [
+        "https://github.com/OpenIPC/firmware/blob/71543b05f3c772bc46665039dba7a6caaeb212c5/general/overlay/etc/init.d/S31hostname#L57-L69"
+      ]
+    },
+    {
+      "match": "title",
+      "pattern": "thingino*",
+      "vendor": "Thingino",
+      "model": "攝影機（Thingino 韌體）",
+      "modelLocalized": {
+        "en": "camera (Thingino firmware)",
+        "ja": "カメラ（Thingino ファームウェア）"
+      },
+      "confidence": "high",
+      "sources": [
+        "https://github.com/themactep/thingino-firmware/blob/ad65bdb7aa0dbcb747a06800beb13e5139cf189d/package/thingino-webui/files/www/index.html#L7",
+        "https://github.com/themactep/thingino-firmware/blob/ad65bdb7aa0dbcb747a06800beb13e5139cf189d/package/thingino-webui/files/www/login.html#L6"
+      ]
+    },
+    {
+      "match": "title",
+      "pattern": "Dafang Hacks",
+      "vendor": "Xiaomi Dafang / Wyze",
+      "model": "攝影機（Dafang Hacks 韌體）",
+      "modelLocalized": {
+        "en": "camera (Dafang Hacks firmware)",
+        "ja": "カメラ（Dafang Hacks ファームウェア）"
+      },
+      "confidence": "high",
+      "sources": [
+        "https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/blob/cd802446baf20b692da8605ef0d24069512b6b79/firmware_mod/www/index.html#L34"
+      ]
+    },
+    {
+      "match": "hostname",
+      "pattern": "dafang",
+      "vendor": "Xiaomi Dafang / Wyze",
+      "model": "攝影機（Dafang Hacks 韌體）",
+      "modelLocalized": {
+        "en": "camera (Dafang Hacks firmware)",
+        "ja": "カメラ（Dafang Hacks ファームウェア）"
+      },
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/blob/cd802446baf20b692da8605ef0d24069512b6b79/firmware_mod/config/hostname.conf.dist#L1"
+      ]
+    },
+    {
+      "match": "title",
+      "pattern": "Yi Cam Config",
+      "vendor": "YI",
+      "model": "攝影機（yi-hack 韌體）",
+      "modelLocalized": {
+        "en": "camera (yi-hack firmware)",
+        "ja": "カメラ（yi-hack ファームウェア）"
+      },
+      "confidence": "high",
+      "sources": [
+        "https://github.com/roleoroleo/yi-hack-Allwinner-v2/blob/a3067f23311f1e4e5023fe346aa41e60796f5fcd/src/www/httpd/htdocs/index.html#L5",
+        "https://github.com/roleoroleo/yi-hack-MStar/blob/d74b11e5fb63bb7ceb6002c525122f081471b1c8/src/www/httpd/htdocs/index.html#L5"
+      ]
+    },
+    {
+      "match": "title",
+      "pattern": "YI-HACK-V5",
+      "vendor": "YI",
+      "model": "攝影機（yi-hack 韌體）",
+      "modelLocalized": {
+        "en": "camera (yi-hack firmware)",
+        "ja": "カメラ（yi-hack ファームウェア）"
+      },
+      "confidence": "high",
+      "sources": [
+        "https://github.com/alienatedsec/yi-hack-v5/blob/a0067f6c9791f0943d18fb76337d788e1908f10a/src/www/httpd/htdocs/index.html#L8"
+      ]
+    },
+    {
+      "match": "hostname",
+      "pattern": "yi-hack",
+      "vendor": "YI",
+      "model": "攝影機（yi-hack 韌體）",
+      "modelLocalized": {
+        "en": "camera (yi-hack firmware)",
+        "ja": "カメラ（yi-hack ファームウェア）"
+      },
+      "confidence": "high",
+      "sources": [
+        "https://github.com/roleoroleo/yi-hack-Allwinner-v2/blob/a3067f23311f1e4e5023fe346aa41e60796f5fcd/src/www/httpd/cgi-bin/set_configs.sh#L104"
+      ]
+    },
+    {
+      "match": "title",
+      "pattern": "picamera MJPEG streaming demo",
+      "vendor": "Raspberry Pi",
+      "model": "攝影機（picamera 串流範例）",
+      "modelLocalized": {
+        "en": "camera (picamera streaming example)",
+        "ja": "カメラ（picamera ストリーミングのサンプル）"
+      },
+      "confidence": "high",
+      "sources": [
+        "https://github.com/waveform80/picamera/blob/7e4f1d379d698c44501fb84b886fadf3fc164b70/docs/examples/web_streaming.py#L11"
+      ]
+    },
+    {
+      "match": "title",
+      "pattern": "μStreamer",
+      "vendor": "µStreamer",
+      "model": "影像串流軟體（網路攝影機或擷取卡）",
+      "modelLocalized": {
+        "en": "video streaming software (webcam or capture card)",
+        "ja": "映像ストリーミングソフトウェア（ウェブカメラまたはキャプチャーカード）"
+      },
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/pikvm/ustreamer/blob/fb599b0b2b88ad1b1cc177729c4007d61f9e7378/src/ustreamer/data/index.html#L6"
+      ]
+    },
+    {
+      "match": "title",
+      "pattern": "ESP32-CAM_MJPEG2SD",
+      "vendor": "Espressif ESP32-CAM",
+      "model": "攝影機模組（ESP32-CAM_MJPEG2SD 韌體）",
+      "modelLocalized": {
+        "en": "camera module (ESP32-CAM_MJPEG2SD firmware)",
+        "ja": "カメラモジュール（ESP32-CAM_MJPEG2SD ファームウェア）"
+      },
+      "confidence": "high",
+      "sources": [
+        "https://github.com/s60sc/ESP32-CAM_MJPEG2SD/blob/3fea6b8b0486607737914c477844e2420953ad4e/data/MJPEG2SD.htm#L11"
+      ]
+    },
+    {
+      "match": "title",
+      "pattern": "Kerberos Agent*",
+      "vendor": "Kerberos.io",
+      "model": "影像監控軟體（攝影機可能在別處）",
+      "modelLocalized": {
+        "en": "video surveillance software (any camera may be elsewhere)",
+        "ja": "映像監視ソフトウェア（カメラは別の場所にある可能性）"
+      },
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/kerberos-io/agent/blob/afde7e908054109fc235ca52518f91175f7bd89c/ui/index.html#L19"
       ]
     }
   ]
