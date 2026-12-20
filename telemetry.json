@@ -1,0 +1,4 @@
+{
+  "version": 1,
+  "endpoint": "https://meridian-production-c97ffac1.up.railway.app/api/ingest"
+}
